@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-relink",
+	"name": "Obsidian Relink",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Relinks already made links in note.",
+	"author": "lieberdev",
+	"authorUrl": "https://github.com/lieberdev",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
